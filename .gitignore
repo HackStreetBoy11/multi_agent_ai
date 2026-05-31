@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+
+# Streamlit
+.streamlit/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Temporary Files
+temp/
+tmp/
+
+# LangGraph / LangChain
+.langgraph/
+checkpoints/
+
+# Generated Reports
+reports/
+outputs/
+
+# SQLite Databases
+*.db
+*.sqlite3
+
+# Streamlit Cache
+.cache/
+
+# Secrets
+secrets.toml
+
+# Rich Console Logs
+*.html
+
+# Uploaded Files
+uploads/
+
+# Downloads
+downloads/
